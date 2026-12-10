@@ -1,0 +1,24 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    font-family: 'Inter', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    background-color: #F4F7FA;
+    color: #172B3A;
+  }
+}
+
+/* Enterprise subtle scrollbars & clean numeric tabular figures */
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+.enterprise-card {
+  @apply bg-white border border-slate-200/80 rounded-lg shadow-sm;
+}
+
+.enterprise-input {
+  @apply w-full rounded-md border border-slate-300 bg-white px-3 py-2 text-sm text-[#172B3A] focus:border-[#0875C9] focus:outline-none focus:ring-2 focus:ring-[#0875C9]/20;
+}
